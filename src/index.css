@@ -1,0 +1,9 @@
+* {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #217741, #0b4d23);
+}
